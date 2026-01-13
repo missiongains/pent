@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Penthouse | High Stakes Memecoins & Perps</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --kakegurui-red: #bc0000;
+            --casino-black: #050505;
+        }
+        
+        body {
+            background-color: var(--casino-black);
+            color: #e5e5e5;
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+        }
+
+        .font-heading { font-family: 'Orbitron', sans-serif; }
+
+        @keyframes pulse-red {
+            0%, 100% { box-shadow: 0 0 20px rgba(188, 0, 0, 0.2); }
+            50% { box-shadow: 0 0 40px rgba(188, 0, 0, 0.6); }
+        }
+
+        .glow-red { animation: pulse-red 3s infinite; }
+
+        .glass-panel {
+            background: rgba(15, 15, 15, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(188, 0, 0, 0.2);
+        }
+
+        .hero-gradient {
+            background: linear-gradient(to bottom, rgba(5,5,5,0) 0%, rgba(5,5,5,1) 100%);
+        }
+
+        .card-hover {
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        .card-hover:hover {
+            transform: translateY(-8px) scale(1.02);
+            border-color: var(--kakegurui-red);
+            box-shadow: 0 10px 30px rgba(188, 0, 0, 0.4);
+        }
+
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #0a0a0a; }
+        ::-webkit-scrollbar-thumb { background: #444; border-radius: 10px; }
+        ::-webkit-scrollbar-thumb:hover { background: var(--kakegurui-red); }
+
+        .ticker-wrap {
+            width: 100%;
+            overflow: hidden;
+            background: rgba(188, 0, 0, 0.1);
+            border-bottom: 1px solid rgba(188, 0, 0, 0.3);
+            padding: 10px 0;
+        }
+
+        @keyframes ticker {
+            0% { transform: translate3d(0, 0, 0); }
+            100% { transform: translate3d(-50%, 0, 0); }
+        }
+
+        .ticker {
+            display: inline-block;
+            white-space: nowrap;
+            animation: ticker 30s linear infinite;
+        }
+    </style>
+</head>
+<body class="selection:bg-red-600 selection:text-white">
+
+    <!-- Top Live Ticker -->
+    <div class="ticker-wrap fixed top-0 z-50">
+        <div class="ticker font-heading text-[10px] font-bold tracking-widest text-red-500">
+            $PEPE +420.69% • $WIF +1,240% • $POPCAT +89% • $SOL SHORT @ $142.50 (+45%) • $BONK +312% • $MYRO +211% • $PEPE +420.69% • $WIF +1,240% • $POPCAT +89% • $SOL SHORT @ $142.50 (+45%) • $BONK +312% • $MYRO +211%
+        </div>
+    </div>
+
+    <!-- Main Container -->
+    <div class="relative z-10 max-w-6xl mx-auto px-6 pt-16 pb-24">
+        
+        <!-- Modernized Hero Header -->
+        <header class="relative mb-24 mt-10 rounded-3xl overflow-hidden min-h-[500px] flex items-end">
+            <!-- Background Image with Overlay -->
+            <div class="absolute inset-0 z-0">
+                <img src="https://images.alphacoders.com/839/839352.png" 
+                     alt="Yumeko Jabami Banner" 
+                     class="w-full h-full object-cover object-top opacity-60">
+                <div class="absolute inset-0 hero-gradient"></div>
+                <div class="absolute inset-0 bg-red-900/10 mix-blend-overlay"></div>
+            </div>
+
+            <!-- Header Content -->
+            <div class="relative z-10 p-8 md:p-16 w-full text-center md:text-left">
+                <div class="inline-flex items-center space-x-2 bg-red-600/20 border border-red-600/50 px-3 py-1 rounded-full mb-6">
+                    <span class="w-2 h-2 bg-red-600 rounded-full animate-pulse"></span>
+                    <span class="text-[10px] font-black tracking-[0.2em] text-white uppercase italic">Private Table No. 001</span>
+                </div>
+                
+                <h1 class="font-heading text-6xl md:text-9xl font-black text-white tracking-tighter leading-none mb-6">
+                    THE <br><span class="text-red-600 italic">PENTHOUSE</span>
+                </h1>
+                
+                <div class="flex flex-col md:flex-row md:items-center gap-8">
+                    <p class="text-zinc-300 text-lg md:text-xl max-w-xl font-light leading-tight">
+                        Exclusive high-stakes memecoin calls and degenerate perps trading. 
+                        <span class="text-white font-semibold italic block mt-1">"Let's gamble until we're insane!"</span>
+                    </p>
+                    
+                    <div class="flex-shrink-0">
+                        <a href="https://t.me/your_link" target="_blank" 
+                           class="group relative inline-flex items-center justify-center px-10 py-5 font-heading text-xl font-bold text-white transition-all duration-300 bg-red-600 rounded-xl focus:outline-none hover:bg-red-700 glow-red transform hover:scale-105 shadow-2xl">
+                            ENTER THE PRIVATE CHAT
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Elite Members Section -->
+        <section class="mb-24">
+            <h2 class="font-heading text-xs text-red-600 font-bold tracking-[0.5em] mb-10 uppercase text-center">Elite Floor Members</h2>
+            <div class="flex flex-wrap justify-center gap-8">
+                <!-- Member 1 -->
+                <div class="flex flex-col items-center space-y-3 group">
+                    <div class="relative">
+                        <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Degen1" class="w-20 h-20 rounded-full border-2 border-red-900 group-hover:border-red-600 transition-colors p-1 bg-zinc-900" alt="Trader">
+                        <div class="absolute bottom-0 right-0 w-5 h-5 bg-green-500 border-2 border-black rounded-full"></div>
+                    </div>
+                    <span class="text-xs font-heading text-zinc-400 group-hover:text-white transition-colors">Whale_Hunter</span>
+                </div>
+                <!-- Member 2 -->
+                <div class="flex flex-col items-center space-y-3 group">
+                    <div class="relative">
+                        <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Degen2" class="w-20 h-20 rounded-full border-2 border-red-900 group-hover:border-red-600 transition-colors p-1 bg-zinc-900" alt="Trader">
+                        <div class="absolute bottom-0 right-0 w-5 h-5 bg-green-500 border-2 border-black rounded-full"></div>
+                    </div>
+                    <span class="text-xs font-heading text-zinc-400 group-hover:text-white transition-colors">LeverageGod</span>
+                </div>
+                <!-- Member 3 -->
+                <div class="flex flex-col items-center space-y-3 group">
+                    <div class="relative">
+                        <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Degen3" class="w-20 h-20 rounded-full border-2 border-red-900 group-hover:border-red-600 transition-colors p-1 bg-zinc-900" alt="Trader">
+                        <div class="absolute bottom-0 right-0 w-5 h-5 bg-green-500 border-2 border-black rounded-full"></div>
+                    </div>
+                    <span class="text-xs font-heading text-zinc-400 group-hover:text-white transition-colors">Yumeko_Bot</span>
+                </div>
+                <!-- Member 4 -->
+                <div class="flex flex-col items-center space-y-3 group">
+                    <div class="relative">
+                        <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Degen4" class="w-20 h-20 rounded-full border-2 border-red-900 group-hover:border-red-600 transition-colors p-1 bg-zinc-900" alt="Trader">
+                        <div class="absolute bottom-0 right-0 w-5 h-5 bg-green-500 border-2 border-black rounded-full"></div>
+                    </div>
+                    <span class="text-xs font-heading text-zinc-400 group-hover:text-white transition-colors">MoonShot_Vet</span>
+                </div>
+                <!-- Member 5 -->
+                <div class="flex flex-col items-center space-y-3 group">
+                    <div class="relative">
+                        <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Degen5" class="w-20 h-20 rounded-full border-2 border-red-900 group-hover:border-red-600 transition-colors p-1 bg-zinc-900" alt="Trader">
+                        <div class="absolute bottom-0 right-0 w-5 h-5 bg-green-500 border-2 border-black rounded-full"></div>
+                    </div>
+                    <span class="text-xs font-heading text-zinc-400 group-hover:text-white transition-colors">PerpPioneer</span>
+                </div>
+                <!-- Member 6 -->
+                <div class="flex flex-col items-center space-y-3 group">
+                    <div class="relative">
+                        <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Degen6" class="w-20 h-20 rounded-full border-2 border-red-900 group-hover:border-red-600 transition-colors p-1 bg-zinc-900" alt="Trader">
+                        <div class="absolute bottom-0 right-0 w-5 h-5 bg-green-500 border-2 border-black rounded-full"></div>
+                    </div>
+                    <span class="text-xs font-heading text-zinc-400 group-hover:text-white transition-colors">AlphaSeeker</span>
+                </div>
+            </div>
+            <p class="text-center mt-8 text-[10px] text-zinc-500 font-bold uppercase tracking-widest">+5,815 OTHER DEGENERATES ACTIVE</p>
+        </section>
+
+        <!-- Active Calls Section -->
+        <section class="mb-24">
+            <h2 class="font-heading text-xs text-red-600 font-bold tracking-[0.5em] mb-6 uppercase">Live Table Calls</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                <div class="glass-panel p-5 rounded-xl border-l-4 border-l-green-500 relative overflow-hidden">
+                    <div class="absolute top-0 right-0 bg-green-500/10 px-2 py-1 text-[8px] font-bold text-green-500">HOT</div>
+                    <div class="flex justify-between items-start mb-2">
+                        <span class="font-heading text-white font-bold">$MOODENG</span>
+                        <span class="bg-green-500/20 text-green-500 text-[10px] px-2 py-0.5 rounded font-bold uppercase">Long</span>
+                    </div>
+                    <p class="text-xs text-zinc-400 font-mono tracking-tighter">Entry: 0.000045 • Target: 0.00012</p>
+                    <div class="mt-3 w-full bg-zinc-800 h-1 rounded-full overflow-hidden">
+                        <div class="bg-green-500 h-full w-[65%]"></div>
+                    </div>
+                </div>
+                <div class="glass-panel p-5 rounded-xl border-l-4 border-l-red-600 relative overflow-hidden">
+                    <div class="absolute top-0 right-0 bg-red-600/10 px-2 py-1 text-[8px] font-bold text-red-600">HIGH RISK</div>
+                    <div class="flex justify-between items-start mb-2">
+                        <span class="font-heading text-white font-bold">$SOL PERP</span>
+                        <span class="bg-red-600/20 text-red-600 text-[10px] px-2 py-0.5 rounded font-bold uppercase">Short</span>
+                    </div>
+                    <p class="text-xs text-zinc-400 font-mono tracking-tighter">Entry: $155 • Target: $138</p>
+                    <div class="mt-3 w-full bg-zinc-800 h-1 rounded-full overflow-hidden">
+                        <div class="bg-red-600 h-full w-[40%]"></div>
+                    </div>
+                </div>
+                <div class="glass-panel p-5 rounded-xl border-l-4 border-l-yellow-500">
+                    <div class="flex justify-between items-start mb-2">
+                        <span class="font-heading text-white font-bold">$POPCAT</span>
+                        <span class="bg-yellow-500/20 text-yellow-500 text-[10px] px-2 py-0.5 rounded font-bold uppercase">Accumulate</span>
+                    </div>
+                    <p class="text-xs text-zinc-400 font-mono tracking-tighter">Range: $0.85 - $0.92</p>
+                    <div class="mt-3 w-full bg-zinc-800 h-1 rounded-full overflow-hidden">
+                        <div class="bg-yellow-500 h-full w-[85%]"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Profit Highlights Section -->
+        <section class="mb-24 grid grid-cols-1 lg:grid-cols-3 gap-12 items-center">
+            <div class="lg:col-span-1">
+                <h2 class="font-heading text-4xl font-black text-white mb-4 italic">JACKPOT <span class="text-red-600">WINNERS</span></h2>
+                <p class="text-zinc-400 leading-relaxed mb-6">The House doesn't stand a chance against us. Recent realized gains from the floor.</p>
+                <div class="relative group cursor-pointer">
+                    <img src="https://images4.alphacoders.com/132/1324706.png" class="rounded-2xl border-2 border-red-900 shadow-2xl transition-transform duration-500 group-hover:scale-[1.02]" alt="Yumeko Wins">
+                    <div class="absolute inset-0 bg-red-900/20 group-hover:bg-transparent transition-colors rounded-2xl"></div>
+                </div>
+            </div>
+            <div class="lg:col-span-2 space-y-4">
+                <div class="glass-panel p-6 rounded-2xl flex items-center justify-between border-r-4 border-r-green-500 card-hover">
+                    <div class="flex items-center space-x-6">
+                        <div class="text-4xl font-black text-green-500 font-heading">+1,420%</div>
+                        <div>
+                            <div class="font-heading font-bold text-white tracking-widest">$PEPE LONG (50x)</div>
+                            <div class="text-xs text-zinc-500 font-mono uppercase">Exit: $0.000018 • Time: 4h</div>
+                        </div>
+                    </div>
+                    <div class="text-green-500 font-black text-2xl">💰</div>
+                </div>
+                <div class="glass-panel p-6 rounded-2xl flex items-center justify-between border-r-4 border-r-green-500 card-hover">
+                    <div class="flex items-center space-x-6">
+                        <div class="text-4xl font-black text-green-500 font-heading">+2,100%</div>
+                        <div>
+                            <div class="font-heading font-bold text-white tracking-widest">$WIF SPOT CALL</div>
+                            <div class="text-xs text-zinc-500 font-mono uppercase">Exit: $2.45 • Time: 12h</div>
+                        </div>
+                    </div>
+                    <div class="text-green-500 font-black text-2xl">💰</div>
+                </div>
+                <div class="glass-panel p-6 rounded-2xl flex items-center justify-between border-r-4 border-r-green-500 card-hover">
+                    <div class="flex items-center space-x-6">
+                        <div class="text-4xl font-black text-green-500 font-heading">+850%</div>
+                        <div>
+                            <div class="font-heading font-bold text-white tracking-widest">$BTC SHORT (100x)</div>
+                            <div class="text-xs text-zinc-500 font-mono uppercase">Exit: Scalped • Time: 45m</div>
+                        </div>
+                    </div>
+                    <div class="text-green-500 font-black text-2xl">💰</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Extended Exchange Links Grid -->
+        <section class="mb-24">
+            <h2 class="font-heading text-xs text-red-600 font-bold tracking-[0.5em] mb-10 text-center uppercase">Approved Trading Venues & Tools</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Bybit -->
+                <a href="#" class="glass-panel p-6 rounded-2xl flex flex-col space-y-4 card-hover group">
+                    <div class="flex justify-between items-start">
+                        <div class="w-12 h-12 bg-yellow-500/10 rounded-lg flex items-center justify-center text-yellow-500 font-bold text-xl">B</div>
+                        <span class="text-[10px] font-bold text-red-600 uppercase tracking-widest">Main Perp</span>
+                    </div>
+                    <div>
+                        <h3 class="font-heading font-bold text-white tracking-widest uppercase">Bybit</h3>
+                        <p class="text-zinc-500 text-xs">Up to $30,000 Bonus & VIP Rebates</p>
+                    </div>
+                </a>
+
+                <!-- MEXC -->
+                <a href="#" class="glass-panel p-6 rounded-2xl flex flex-col space-y-4 card-hover group">
+                    <div class="flex justify-between items-start">
+                        <div class="w-12 h-12 bg-teal-500/10 rounded-lg flex items-center justify-center text-teal-500 font-bold text-xl">M</div>
+                        <span class="text-[10px] font-bold text-red-600 uppercase tracking-widest">Zero Fee</span>
+                    </div>
+                    <div>
+                        <h3 class="font-heading font-bold text-white tracking-widest uppercase">MEXC</h3>
+                        <p class="text-zinc-500 text-xs">Lowest Fees & Highest Perp Leverage</p>
+                    </div>
+                </a>
+
+                <!-- Binance -->
+                <a href="#" class="glass-panel p-6 rounded-2xl flex flex-col space-y-4 card-hover group">
+                    <div class="flex justify-between items-start">
+                        <div class="w-12 h-12 bg-orange-500/10 rounded-lg flex items-center justify-center text-orange-500 font-bold text-xl">Bn</div>
+                        <span class="text-[10px] font-bold text-red-600 uppercase tracking-widest">Tier 1</span>
+                    </div>
+                    <div>
+                        <h3 class="font-heading font-bold text-white tracking-widest uppercase">Binance</h3>
+                        <p class="text-zinc-500 text-xs">Industry Standard Liquidity</p>
+                    </div>
+                </a>
+
+                <!-- Bitget -->
+                <a href="#" class="glass-panel p-6 rounded-2xl flex flex-col space-y-4 card-hover group">
+                    <div class="flex justify-between items-start">
+                        <div class="w-12 h-12 bg-cyan-500/10 rounded-lg flex items-center justify-center text-cyan-500 font-bold text-xl">Bg</div>
+                        <span class="text-[10px] font-bold text-red-600 uppercase tracking-widest">Copytrade</span>
+                    </div>
+                    <div>
+                        <h3 class="font-heading font-bold text-white tracking-widest uppercase">Bitget</h3>
+                        <p class="text-zinc-500 text-xs">Elite Copy Trading Features</p>
+                    </div>
+                </a>
+
+                <!-- Pump.fun -->
+                <a href="#" class="glass-panel p-6 rounded-2xl flex flex-col space-y-4 card-hover group border-dashed">
+                    <div class="flex justify-between items-start">
+                        <div class="w-12 h-12 bg-green-500/10 rounded-lg flex items-center justify-center text-green-500 font-bold text-xl">P</div>
+                        <span class="text-[10px] font-bold text-red-600 uppercase tracking-widest">Memes</span>
+                    </div>
+                    <div>
+                        <h3 class="font-heading font-bold text-white tracking-widest uppercase">Pump.Fun</h3>
+                        <p class="text-zinc-500 text-xs">Front-running the Next Big Play</p>
+                    </div>
+                </a>
+
+                <!-- TradingView -->
+                <a href="#" class="glass-panel p-6 rounded-2xl flex flex-col space-y-4 card-hover group">
+                    <div class="flex justify-between items-start">
+                        <div class="w-12 h-12 bg-blue-500/10 rounded-lg flex items-center justify-center text-blue-500 font-bold text-xl">TV</div>
+                        <span class="text-[10px] font-bold text-red-600 uppercase tracking-widest">Tooling</span>
+                    </div>
+                    <div>
+                        <h3 class="font-heading font-bold text-white tracking-widest uppercase">TradingView</h3>
+                        <p class="text-zinc-500 text-xs">Unlock Essential Charts & Indicators</p>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="mb-24">
+            <h2 class="font-heading text-xs text-red-600 font-bold tracking-[0.5em] mb-12 text-center uppercase">Deals from the Floor</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="glass-panel p-8 rounded-2xl italic relative border-t-2 border-t-red-900">
+                    <span class="absolute -top-4 left-6 bg-red-600 text-white px-2 py-0.5 text-[8px] font-black uppercase tracking-widest rounded">Verified Profit</span>
+                    <p class="text-zinc-300 mb-6 text-sm leading-relaxed">"Started with $500. Now sitting on $25k in less than two weeks. This chat isn't a room, it's a gold mine. Yumeko vibes only."</p>
+                    <div class="flex items-center space-x-3">
+                        <img src="https://api.dicebear.com/7.x/pixel-art/svg?seed=Test1" class="w-10 h-10 rounded-lg bg-red-900/20" alt="Avatar">
+                        <div>
+                            <span class="text-xs font-bold text-white block uppercase tracking-wider">Degen_King99</span>
+                            <span class="text-[8px] text-zinc-500 font-bold uppercase tracking-widest">VIP Member</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="glass-panel p-8 rounded-2xl italic relative border-t-2 border-t-red-900">
+                    <span class="absolute -top-4 left-6 bg-red-600 text-white px-2 py-0.5 text-[8px] font-black uppercase tracking-widest rounded">Verified Profit</span>
+                    <p class="text-zinc-300 mb-6 text-sm leading-relaxed">"The perp signals are clinical. 80%+ accuracy on high leverage. If you aren't in the Penthouse, you're donating to the market."</p>
+                    <div class="flex items-center space-x-3">
+                        <img src="https://api.dicebear.com/7.x/pixel-art/svg?seed=Test2" class="w-10 h-10 rounded-lg bg-zinc-900" alt="Avatar">
+                        <div>
+                            <span class="text-xs font-bold text-white block uppercase tracking-wider">Alpha_Loner</span>
+                            <span class="text-[8px] text-zinc-500 font-bold uppercase tracking-widest">Scalp Specialist</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="glass-panel p-8 rounded-2xl italic relative border-t-2 border-t-red-900">
+                    <span class="absolute -top-4 left-6 bg-red-600 text-white px-2 py-0.5 text-[8px] font-black uppercase tracking-widest rounded">Verified Profit</span>
+                    <p class="text-zinc-300 mb-6 text-sm leading-relaxed">"I've seen memecoin groups before, but nothing hits like this. The calls are early, the logic is sound, and the profits are insane."</p>
+                    <div class="flex items-center space-x-3">
+                        <img src="https://api.dicebear.com/7.x/pixel-art/svg?seed=Test3" class="w-10 h-10 rounded-lg bg-blue-900/20" alt="Avatar">
+                        <div>
+                            <span class="text-xs font-bold text-white block uppercase tracking-wider">Sol_Maxi</span>
+                            <span class="text-[8px] text-zinc-500 font-bold uppercase tracking-widest">Early Adopter</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final Call Section -->
+        <section class="mb-24 relative rounded-3xl overflow-hidden glass-panel p-12 text-center">
+            <div class="absolute inset-0 bg-red-600/5 pointer-events-none"></div>
+            <h2 class="font-heading text-4xl md:text-5xl font-black text-white mb-6 uppercase tracking-tighter">Ready to bet it <span class="text-red-600">all?</span></h2>
+            <p class="text-zinc-400 max-w-xl mx-auto mb-10 font-light">Join the most dangerous trading floor on Telegram. We don't trade for crumbs. We trade for the Penthouse.</p>
+            <a href="https://t.me/your_link" target="_blank" class="inline-block bg-white text-black font-heading font-black px-12 py-5 rounded-xl hover:bg-red-600 hover:text-white transition-all duration-300 transform hover:scale-105 shadow-xl">JOIN THE TABLE NOW</a>
+        </section>
+
+        <!-- Footer -->
+        <footer class="mt-20 text-center text-zinc-600 space-y-8">
+            <div class="flex justify-center space-x-8 md:space-x-12">
+                <img src="https://static1.cbrimages.com/wordpress/wp-content/uploads/2021/08/kakegurui-yumeko-jabami-cards.jpg" class="h-24 md:h-36 rounded-xl opacity-30 grayscale hover:grayscale-0 hover:opacity-100 transition-all duration-700 cursor-help" alt="Yumeko Cards">
+                <img src="https://images.squarespace-cdn.com/content/v1/5fe4cae1d961fd5d64736f44/1614741300898-U15545X1R2R2Q98G2X9W/yumeko.jpg" class="h-24 md:h-36 rounded-xl opacity-30 grayscale hover:grayscale-0 hover:opacity-100 transition-all duration-700 cursor-help" alt="Yumeko Poker Face">
+            </div>
+            <div class="space-y-4">
+                <p class="text-[10px] tracking-[0.4em] uppercase font-bold text-red-900">Gamble responsibly • Not Financial Advice • 100x or Bust</p>
+                <p class="text-[10px] text-zinc-800 font-black">© THE PENTHOUSE 2024 • DESIGNED FOR THE INSANE</p>
+            </div>
+        </footer>
+
+    </div>
+
+    <!-- Background Card Decoration -->
+    <div class="fixed bottom-0 left-0 p-10 opacity-5 hidden lg:block select-none pointer-events-none">
+        <div class="w-32 h-48 border-2 border-red-600 rounded-lg transform -rotate-12 flex items-center justify-center font-heading text-6xl text-red-600 font-bold">K</div>
+    </div>
+    <div class="fixed top-20 right-0 p-10 opacity-5 hidden lg:block select-none pointer-events-none">
+        <div class="w-32 h-48 border-2 border-zinc-700 rounded-lg transform rotate-12 flex items-center justify-center font-heading text-6xl text-zinc-700 font-bold">A</div>
+    </div>
+
+</body>
+</html>
